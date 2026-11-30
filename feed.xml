@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Eddie's Morning AI Briefing</title>
+  <link>https://eddie-nasser.github.io/mab-6997e57d250b5510785ba454/</link>
+  <atom:link href="https://eddie-nasser.github.io/mab-6997e57d250b5510785ba454/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en-us</language>
+  <description>Private daily deep-dive on AI for legal and professional-services firms, generated with NotebookLM from public sources Eddie bookmarked.</description>
+  <itunes:author>Eddie Nasser</itunes:author>
+  <itunes:owner><itunes:name>Eddie Nasser</itunes:name></itunes:owner>
+  <itunes:image href="https://eddie-nasser.github.io/mab-6997e57d250b5510785ba454/cover.png"/>
+  <image><url>https://eddie-nasser.github.io/mab-6997e57d250b5510785ba454/cover.png</url><title>Eddie's Morning AI Briefing</title><link>https://eddie-nasser.github.io/mab-6997e57d250b5510785ba454/</link></image>
+  <itunes:category text="Technology"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:block>yes</itunes:block>
+  <lastBuildDate>Mon, 30 Nov 2026 00:11:37 -0800</lastBuildDate>
+  <item>
+    <title>Ep. 1: Rearchitecting Professional Services for AI Agents</title>
+    <description>Topics:
+- Anthropic’s “Working with AI” interviews — organizational change, not chatbots (vas and Ethan Mollick)
+- A personal legal-work benchmark for lawyers (Sol Irvine)
+- Litigation as a workflow graph — lit-lang / litgraph (David Awad, replying to Abe)
+- Cache case law in the KV prefix to fix citation and quoting (Joseph)
+- How public AI evals work, fail, and what to measure instead (Eugene Yan)
+- MeMo in production: a company-brain memory model vs. retrieval (Jacob Posel)
+- Knowledge vs. context: Hex’s self-learning Knowledge Engine (Izzy Miller)
+- Evals should be at the task level, not the benchmark level (Viv)
+- Why getting rigorous about evals will start with vibecoding (Viv)
+- Use agents to interpolate evals from existing tasks, not invent them from scratch (Viv)
+- NVIDIA open-sources Auto Ontology for enterprise meaning (Tech with Mak)
+- What to expect when you’re deploying AI in the enterprise (Michael Chen)
+- Harness, loop, and graph: the layers that decide if an agent works (Whitemon)
+- Evaluating long-horizon agent traces with small, cheap questions (Judgment Labs)
+- Gemini Notebook (NotebookLM) API and MCP open to personal accounts (かぶまる / kabumaru)
+- Confirmation: first version of the Gemini Notebook API and MCP is out (Trond Wuellner)
+- Obsidian ships official connectors for agents, with local data ownership (Obsidian)
+- “Evals are the most durable thing you can build” (Chad Wahlquist)
+- Building ~2,000 RL environments for coding and knowledge work, including law (Ben Burtenshaw)
+- Diffusion world models for agentic RL (Patronus AI, NeurIPS 2026)</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Anthropic’s “Working with AI” interviews — organizational change, not chatbots (vas and Ethan Mollick)</li><li>A personal legal-work benchmark for lawyers (Sol Irvine)</li><li>Litigation as a workflow graph — lit-lang / litgraph (David Awad, replying to Abe)</li><li>Cache case law in the KV prefix to fix citation and quoting (Joseph)</li><li>How public AI evals work, fail, and what to measure instead (Eugene Yan)</li><li>MeMo in production: a company-brain memory model vs. retrieval (Jacob Posel)</li><li>Knowledge vs. context: Hex’s self-learning Knowledge Engine (Izzy Miller)</li><li>Evals should be at the task level, not the benchmark level (Viv)</li><li>Why getting rigorous about evals will start with vibecoding (Viv)</li><li>Use agents to interpolate evals from existing tasks, not invent them from scratch (Viv)</li><li>NVIDIA open-sources Auto Ontology for enterprise meaning (Tech with Mak)</li><li>What to expect when you’re deploying AI in the enterprise (Michael Chen)</li><li>Harness, loop, and graph: the layers that decide if an agent works (Whitemon)</li><li>Evaluating long-horizon agent traces with small, cheap questions (Judgment Labs)</li><li>Gemini Notebook (NotebookLM) API and MCP open to personal accounts (かぶまる / kabumaru)</li><li>Confirmation: first version of the Gemini Notebook API and MCP is out (Trond Wuellner)</li><li>Obsidian ships official connectors for agents, with local data ownership (Obsidian)</li><li>“Evals are the most durable thing you can build” (Chad Wahlquist)</li><li>Building ~2,000 RL environments for coding and knowledge work, including law (Ben Burtenshaw)</li><li>Diffusion world models for agentic RL (Patronus AI, NeurIPS 2026)</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-001/episode-001.m4a" length="43208968" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-001</guid>
+    <pubDate>Mon, 30 Nov 2026 00:11:37 -0800</pubDate>
+    <itunes:duration>0:59:06</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
