@@ -14,7 +14,27 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Mon, 30 Nov 2026 00:11:37 -0800</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 05:55:01 -0800</lastBuildDate>
+  <item>
+    <title>Ep. 2: Legal RL environments, buying services firms, and evals that hold up</title>
+    <description>Topics:
+- Hatchery: hundreds of legal RL environments built with experts in the loop (Henry Mao)
+- What to know before buying your first services business to transform with AI (Zeynep Yavuz Willson, General Catalyst)
+- Five eval best practices from Anthropic (Anmol Tukrel)
+- There is no such thing as a non-verifiable task (bayes)
+- Single-number rewards are too thin: knowledge-guided review (Akshay Pachaar)
+- Loops you can trust (lauren / @poteto)
+- A frontier model plans while cheap open-weights workers fan out (Adam Hearn / Martin Casado)
+- Langfuse skill management, MCP servers that ship their own skills (Boris Cherny), and Tenex open-diagram</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Hatchery: hundreds of legal RL environments built with experts in the loop (Henry Mao)</li><li>What to know before buying your first services business to transform with AI (Zeynep Yavuz Willson, General Catalyst)</li><li>Five eval best practices from Anthropic (Anmol Tukrel)</li><li>There is no such thing as a non-verifiable task (bayes)</li><li>Single-number rewards are too thin: knowledge-guided review (Akshay Pachaar)</li><li>Loops you can trust (lauren / @poteto)</li><li>A frontier model plans while cheap open-weights workers fan out (Adam Hearn / Martin Casado)</li><li>Langfuse skill management, MCP servers that ship their own skills (Boris Cherny), and Tenex open-diagram</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-002/episode-002.m4a" length="15521844" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-002</guid>
+    <pubDate>Tue, 01 Dec 2026 05:55:01 -0800</pubDate>
+    <itunes:duration>0:21:13</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 1: Rearchitecting Professional Services for AI Agents</title>
     <description>Topics:
