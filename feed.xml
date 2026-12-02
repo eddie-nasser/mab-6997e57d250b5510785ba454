@@ -14,7 +14,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Tue, 01 Dec 2026 05:55:01 -0800</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 17:14:39 -0800</lastBuildDate>
+  <item>
+    <title>Ep. 3: What is an AI-native law firm? Compounding, and who keeps it</title>
+    <description>Topics:
+- Eddie's working thesis: a firm is AI-native when its work compounds and the gains stay with the firm
+- What do you sell when AI does the work? Maister, leverage and pricing (Eddie Nasser)
+- The Compounding Law Firm: evals, promotion and firm-owned improvement loops (Eddie Nasser, draft)
+- How Crosby does evals, and what Crosby says an AI law firm is
+- Services: The New Software (Julien Bek, Sequoia)
+- Self-improving tax agents (Thrive Holdings and OpenAI) and eval-driven development (Tenex)
+- Moats, data effects and a new Cravath (Hockenmaier, Hedtke, Harvey's Word grader)
+- Compounders, PE law-firm MSOs and the skeptics (General Catalyst, ACG, TechCrunch, Fog City)
+- Garfield.Law, Norm Law, and Jamie Tsohn's field notes on AI-native firms</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Eddie&#x27;s working thesis: a firm is AI-native when its work compounds and the gains stay with the firm</li><li>What do you sell when AI does the work? Maister, leverage and pricing (Eddie Nasser)</li><li>The Compounding Law Firm: evals, promotion and firm-owned improvement loops (Eddie Nasser, draft)</li><li>How Crosby does evals, and what Crosby says an AI law firm is</li><li>Services: The New Software (Julien Bek, Sequoia)</li><li>Self-improving tax agents (Thrive Holdings and OpenAI) and eval-driven development (Tenex)</li><li>Moats, data effects and a new Cravath (Hockenmaier, Hedtke, Harvey&#x27;s Word grader)</li><li>Compounders, PE law-firm MSOs and the skeptics (General Catalyst, ACG, TechCrunch, Fog City)</li><li>Garfield.Law, Norm Law, and Jamie Tsohn&#x27;s field notes on AI-native firms</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-003/episode-003.m4a" length="16570443" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-003</guid>
+    <pubDate>Tue, 01 Dec 2026 17:14:39 -0800</pubDate>
+    <itunes:duration>0:22:39</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 2: Legal RL environments, buying services firms, and evals that hold up</title>
     <description>Topics:
