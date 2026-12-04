@@ -14,7 +14,23 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Thu, 03 Dec 2026 05:57:38 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 05:45:07 -0800</lastBuildDate>
+  <item>
+    <title>Ep. 6: Harnesses, retrieval and agent org design beat model choice in legal AI</title>
+    <description>Topics:
+- grubel: co-specializing the harness and screener model on Harvey LAB due-diligence data rooms (pass rates from 7-31% to 75-80%, 2.5-5.5x lower latency)
+- Harvey (Calvin Qi): fine-tuned Nemotron embedder and reranker for case-law retrieval
+- Stanford/Northeastern 'Agent Management Science': how organizing agents changes results
+- Mark Ajzenstadt: a four-part legal eval harness (golden set, deterministic checks, LLM judge, human calibration)</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>grubel: co-specializing the harness and screener model on Harvey LAB due-diligence data rooms (pass rates from 7-31% to 75-80%, 2.5-5.5x lower latency)</li><li>Harvey (Calvin Qi): fine-tuned Nemotron embedder and reranker for case-law retrieval</li><li>Stanford/Northeastern &#x27;Agent Management Science&#x27;: how organizing agents changes results</li><li>Mark Ajzenstadt: a four-part legal eval harness (golden set, deterministic checks, LLM judge, human calibration)</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-006/episode-006.m4a" length="17127824" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-006</guid>
+    <pubDate>Fri, 04 Dec 2026 05:45:07 -0800</pubDate>
+    <itunes:duration>0:23:25</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 5: Legal reasoning benchmarks, cheaper trace evals, and the bitter lesson for agent memory</title>
     <description>Topics:
