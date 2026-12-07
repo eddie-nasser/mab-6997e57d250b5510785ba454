@@ -14,7 +14,24 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Fri, 04 Dec 2026 05:45:07 -0800</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 05:51:24 -0800</lastBuildDate>
+  <item>
+    <title>Ep. 7: Ticketing systems, production gates and clean RL environments for agents</title>
+    <description>Topics:
+- Harrison Chase: the unreasonable effectiveness of ticketing systems for agents, and coding-agent primitives for knowledge work
+- @mardehaym's six production gates for agents
+- Quality control for RL environments: leaked answers, flawed benchmarks, reward hacks and judge alignment
+- Model and agent evaluation at scale: Baseten's guide and Replit Agent
+- Ramp Glass: table stakes for proactive agents</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Harrison Chase: the unreasonable effectiveness of ticketing systems for agents, and coding-agent primitives for knowledge work</li><li>@mardehaym&#x27;s six production gates for agents</li><li>Quality control for RL environments: leaked answers, flawed benchmarks, reward hacks and judge alignment</li><li>Model and agent evaluation at scale: Baseten&#x27;s guide and Replit Agent</li><li>Ramp Glass: table stakes for proactive agents</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-007/episode-007.m4a" length="11411587" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-007</guid>
+    <pubDate>Mon, 07 Dec 2026 05:51:24 -0800</pubDate>
+    <itunes:duration>0:15:35</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 6: Harnesses, retrieval and agent org design beat model choice in legal AI</title>
     <description>Topics:
