@@ -14,7 +14,30 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Mon, 07 Dec 2026 05:51:24 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 05:50:51 -0800</lastBuildDate>
+  <item>
+    <title>Ep. 8: Why AI agents commit legal malpractice</title>
+    <description>Topics:
+- Litil's Malpractice Bench: 11 models, 641 client representations, top model (GPT-6.2 Astra) clean in 26.7%
+- @mardehaym's production-grade enterprise agent checklist
+- Twolabs' audit of 40,295 public RL tasks: 1,278 confirmed shortcuts
+- Delphik: RL task QA should be separated from task creation
+- Forward Deployed Engineering 101: evals primer (@Nicolo_Tognoni)
+- @joshcons0: how to compensate employees for automating their own work
+- Judgment Labs: one harness for every agent, TrajectoryStore, and trace analysis with judges across agent versions
+- micro1: principles for using company data in RL environments
+- Glean: a context layer starts with unified search
+- LangChain: building persistent agents
+- Satya Nadella: "The Two Frontiers of Intelligence"</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Litil&#x27;s Malpractice Bench: 11 models, 641 client representations, top model (GPT-6.2 Astra) clean in 26.7%</li><li>@mardehaym&#x27;s production-grade enterprise agent checklist</li><li>Twolabs&#x27; audit of 40,295 public RL tasks: 1,278 confirmed shortcuts</li><li>Delphik: RL task QA should be separated from task creation</li><li>Forward Deployed Engineering 101: evals primer (@Nicolo_Tognoni)</li><li>@joshcons0: how to compensate employees for automating their own work</li><li>Judgment Labs: one harness for every agent, TrajectoryStore, and trace analysis with judges across agent versions</li><li>micro1: principles for using company data in RL environments</li><li>Glean: a context layer starts with unified search</li><li>LangChain: building persistent agents</li><li>Satya Nadella: &quot;The Two Frontiers of Intelligence&quot;</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-008/episode-008.m4a" length="11333824" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-008</guid>
+    <pubDate>Wed, 09 Dec 2026 05:50:51 -0800</pubDate>
+    <itunes:duration>0:15:29</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 7: Ticketing systems, production gates and clean RL environments for agents</title>
     <description>Topics:
