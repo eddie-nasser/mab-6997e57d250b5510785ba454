@@ -14,7 +14,25 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Wed, 09 Dec 2026 05:50:51 -0800</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:47:58 -0600</lastBuildDate>
+  <item>
+    <title>Ep. 9: Engineering Autonomous AI for High-Stakes Work</title>
+    <description>Topics:
+- @sahkho (OpenAI): evals for the internal IT Agent: read traces, fix the harness first, calibrate LLM judges on 20–50 held-out tickets
+- LangChain harness engineering: deepagents-cli on Terminal Bench 2.0 went from 52.8 to 66.5 with only harness changes, model held fixed
+- @mardehaym: how to redesign any role in your enterprise to be AI-native, in 15 steps
+- Uber Vibe: the platform behind 30,000 AI-built internal apps
+- Tenex Labs: 35 mistakes companies make implementing AI
+- LangSmith Managed Agents launch (product announcement)</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>@sahkho (OpenAI): evals for the internal IT Agent: read traces, fix the harness first, calibrate LLM judges on 20–50 held-out tickets</li><li>LangChain harness engineering: deepagents-cli on Terminal Bench 2.0 went from 52.8 to 66.5 with only harness changes, model held fixed</li><li>@mardehaym: how to redesign any role in your enterprise to be AI-native, in 15 steps</li><li>Uber Vibe: the platform behind 30,000 AI-built internal apps</li><li>Tenex Labs: 35 mistakes companies make implementing AI</li><li>LangSmith Managed Agents launch (product announcement)</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-009/episode-009.m4a" length="14928122" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-009</guid>
+    <pubDate>Fri, 11 Dec 2026 07:47:58 -0600</pubDate>
+    <itunes:duration>0:20:24</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 8: Why AI agents commit legal malpractice</title>
     <description>Topics:
