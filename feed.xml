@@ -14,7 +14,25 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Fri, 11 Dec 2026 07:47:58 -0600</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 05:50:23 -0800</lastBuildDate>
+  <item>
+    <title>Ep. 10: Why AI Company Brains Fail Law Firms</title>
+    <description>Topics:
+- Michael Bock: "The most interesting question in the world right now" — ~40 companies sorted into a Diffusion camp (deploy cos, AI PE rollups, custom post-training) and a Training camp (RL environments and tasks); tasks worth 5-10x raw data
+- @mardehaym: why a firm-wide company brain fails where a governed system of action scoped to one workflow works
+- @harshbhatt7585: reward signals — grade outcomes, check everything you ask for, break LLM-as-judge into rubric items
+- @trq212: spec, HTML mockups, then build piece by piece
+- @OpenMotus: 7-setting Claude Duet orchestrator
+- Firecrawl Marketing Teardown launch (product announcement)</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Michael Bock: &quot;The most interesting question in the world right now&quot; — ~40 companies sorted into a Diffusion camp (deploy cos, AI PE rollups, custom post-training) and a Training camp (RL environments and tasks); tasks worth 5-10x raw data</li><li>@mardehaym: why a firm-wide company brain fails where a governed system of action scoped to one workflow works</li><li>@harshbhatt7585: reward signals — grade outcomes, check everything you ask for, break LLM-as-judge into rubric items</li><li>@trq212: spec, HTML mockups, then build piece by piece</li><li>@OpenMotus: 7-setting Claude Duet orchestrator</li><li>Firecrawl Marketing Teardown launch (product announcement)</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-010/episode-010.m4a" length="7960794" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-010</guid>
+    <pubDate>Mon, 14 Dec 2026 05:50:23 -0800</pubDate>
+    <itunes:duration>0:10:52</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 9: Engineering Autonomous AI for High-Stakes Work</title>
     <description>Topics:
