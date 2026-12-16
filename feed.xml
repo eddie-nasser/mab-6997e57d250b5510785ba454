@@ -14,7 +14,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Mon, 14 Dec 2026 05:50:23 -0800</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 22:48:55 +0900</lastBuildDate>
+  <item>
+    <title>Ep. 11: How AI Decision Models Replace Chatbots</title>
+    <description>Topics:
+- Gemini Decision 2 launch: calibrated yes/no, choice and rubric scoring over contracts, PDFs and transcripts; $0.10 per 1M input tokens, $0 output, 120-170 ms, 256K context
+- @mardehaym: an enterprise AI brain (live systems of record, policy-as-code, governed model gateway, golden regression suites) versus 100 personal Obsidian vaults
+- @WalidBou07's Freefall: open-source clone of OpenAI Skydive; planner, fast decision model and safety gate, and what data leaves the computer</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Gemini Decision 2 launch: calibrated yes/no, choice and rubric scoring over contracts, PDFs and transcripts; $0.10 per 1M input tokens, $0 output, 120-170 ms, 256K context</li><li>@mardehaym: an enterprise AI brain (live systems of record, policy-as-code, governed model gateway, golden regression suites) versus 100 personal Obsidian vaults</li><li>@WalidBou07&#x27;s Freefall: open-source clone of OpenAI Skydive; planner, fast decision model and safety gate, and what data leaves the computer</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-011/episode-011.m4a" length="11458111" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-011</guid>
+    <pubDate>Wed, 16 Dec 2026 22:48:55 +0900</pubDate>
+    <itunes:duration>0:15:39</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 10: Why AI Company Brains Fail Law Firms</title>
     <description>Topics:
