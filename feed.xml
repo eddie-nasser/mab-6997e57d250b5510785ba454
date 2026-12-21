@@ -14,7 +14,23 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:block>yes</itunes:block>
-  <lastBuildDate>Wed, 16 Dec 2026 22:48:55 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 22:46:17 +0900</lastBuildDate>
+  <item>
+    <title>Ep. 12: Why Expert Traces Beat AI Models</title>
+    <description>Topics:
+- Varun Shenoy on Long Lake's Agent Factory: one swappable Nexus Managed Agents control plane across 40+ services businesses, 2x+ harness cost swings on Vals AI Harness Bench, and owning businesses to own operator-judged traces
+- LangChain's raven-1 Trajectory Model: evaluating 100% of multi-million-token production runs at ~450x lower cost than Opus 5.5 (77.3 at $1.14/1,000 trajectories)
+- Google Research's Model Specializer: domain-expert fine-tuning (+11.7 pts open-weight / +7.5 pts API-based), data-leakage guardrails, and cutting failure rates from 14.7% to 5.3% with an independent Auditor Agent
+- Anthropic's Claude Code best-practices shift (1,053-person auto-mode study: ~14% human catch rate vs 89% auto-mode block rate), Kale Panoho on AI labs buying production data and RL grader limits, and RetoolOS LLM-to-code conversion</description>
+    <content:encoded><![CDATA[<p>Topics:</p><ul><li>Varun Shenoy on Long Lake&#x27;s Agent Factory: one swappable Nexus Managed Agents control plane across 40+ services businesses, 2x+ harness cost swings on Vals AI Harness Bench, and owning businesses to own operator-judged traces</li><li>LangChain&#x27;s raven-1 Trajectory Model: evaluating 100% of multi-million-token production runs at ~450x lower cost than Opus 5.5 (77.3 at $1.14/1,000 trajectories)</li><li>Google Research&#x27;s Model Specializer: domain-expert fine-tuning (+11.7 pts open-weight / +7.5 pts API-based), data-leakage guardrails, and cutting failure rates from 14.7% to 5.3% with an independent Auditor Agent</li><li>Anthropic&#x27;s Claude Code best-practices shift (1,053-person auto-mode study: ~14% human catch rate vs 89% auto-mode block rate), Kale Panoho on AI labs buying production data and RL grader limits, and RetoolOS LLM-to-code conversion</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/eddie-nasser/mab-6997e57d250b5510785ba454/releases/download/ep-012/episode-012.m4a" length="11542933" type="audio/x-m4a"/>
+    <guid isPermaLink="false">mab-6997e57d250b5510785ba454-ep-012</guid>
+    <pubDate>Mon, 21 Dec 2026 22:46:17 +0900</pubDate>
+    <itunes:duration>0:15:46</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Ep. 11: How AI Decision Models Replace Chatbots</title>
     <description>Topics:
